@@ -1,12 +1,15 @@
-Welcome to the qmcpack wiki!
+```bash
+git clone git@github.com:correaa/qmcpack.git
+cd qmcpack
+```
 
 Synchronize with upstream QMCPACK
 
 ```bash
-╰─$ git remote add upstream git://github.com/QMCPACK/qmcpack
-╰─$ git fetch upstream
-╰─$ git reset --hard upstream/develop
-╰─$ git push
+git remote add upstream git://github.com/QMCPACK/qmcpack
+git fetch upstream
+git reset --hard upstream/develop
+git push
 ```
 
 (once)
@@ -18,6 +21,7 @@ cd qmcpack
 ```
 
 ```bash
+cd build
 cmake -DCMAKE_C_COMPILER=mpicc -DCMAKE_CXX_COMPILER=mpicxx -DBUILD_AFQMC=1 -DBUILD_PPCONVERT=1 -DQMC_MIXED_PRECISION=1 -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_FLAGS="-Werror" -DMPIEXEC_PREFLAGS="--allow-run-as-root;--bind-to;none" ..
 make ppconvert afqmc test_afqmc_matrix test_afqmc_numerics test_afqmc_slaterdeterminantoperations test_afqmc_walkers test_afqmc_hamiltonians test_afqmc_hamiltonian_operations test_afqmc_phmsd test_afqmc_wfn_factory test_afqmc_prop_factory test_afqmc_estimators qmc-afqmc-performance
 ctest -R ppconvert --output-on-failure
