@@ -1,12 +1,12 @@
 ```bash
-git clone https://github.com/correaa/qmcpack.git
+git clone git@github.com:correaa/qmcpack.git
 cd qmcpack
 ```
 
 Synchronize with upstream QMCPACK
 
 ```bash
-git remote add upstream  https://github.com/QMCPACK/qmcpack.git
+git remote add upstream git@github.com:QMCPACK/qmcpack.git
 git fetch upstream
 git reset --hard upstream/develop
 git push  # may need token (instead of password)
