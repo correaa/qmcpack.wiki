@@ -12,6 +12,11 @@ git reset --hard upstream/develop
 git push  # may need token (instead of password)
 ```
 
+(one for Fedora)
+```bash
+sudo dnf install libxml2-devel
+```
+
 (once)
 ```bash
 apt-get -qq update && apt-get -qq install --no-install-recommends -y libblas-dev liblapack-dev libfftw3-dev libboost-serialization-dev libopenmpi-dev gfortran g++ cmake make git ca-certificates   numdiff  python3 python3-numpy python3-h5py python3-mpi4py python3-
