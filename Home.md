@@ -32,3 +32,13 @@ make ppconvert afqmc test_afqmc_matrix test_afqmc_numerics test_afqmc_slaterdete
 ctest -R ppconvert --output-on-failure
 ctest -R afqmc     --output-on-failure
 ```
+
+## On Mac
+
+```shell
+brew install hdf5
+```
+
+```shell
+cmake .. -DCMAKE_C_COMPILER=mpicc -DCMAKE_CXX_COMPILER=mpicxx -DBUILD_AFQMC=1 -DQMC_CXX_STANDARD=17 -DQMC_MIXED_PRECISION=1 -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_FLAGS="-Werror" -DMPIEXEC_PREFLAGS="--allow-run-as-root;--bind-to;none" -DQMC_OMP=OFF
+```
